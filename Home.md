@@ -39,5 +39,15 @@ and finish the migration with further choices.
 
 This utility supports all types of migrations using the above types of sources and targets except the File system to file system. 
 
-Choose Source 
+We'll see a quick demo on how to migrate SSIS Catalog from on-premise SQL Server to SSIS in Azure Data Factory.
+
+### Choose Source 
+
+### Choose Target
+Choose from the Target Type drop-down SSIS in Azure Data Factory. 
+Provide Azure SQL Server hostname, admin SQL server authentication user name, and password.
+Note: This utility only supports SQL authentication for Azure SSIS at the moment. 
+
+
+
 
