@@ -37,6 +37,7 @@ Use again the same utility on the target server and this time choose the source 
 Choose target server SSIS in SQL server or SSIS in Azure Data Factory as applicable.
 and finish the migration with further choices.
 
-The first step for this staging SSIS Catalog to a file system folder from the source catalog. And later copy this catalog to the target server and import it from the file system folder into the target.
-
 This utility supports all types of migrations using the above types of sources and targets except the File system to file system. 
+
+Choose Source 
+
